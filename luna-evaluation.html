@@ -58,7 +58,19 @@
 <p>Claude Code was the build tool. The available build and evaluation records do not identify the underlying Claude model version.</p>
 <ul><li><strong>2</strong> means the expected behaviour was visible.</li><li><strong>1</strong> means the build made progress with a gap.</li><li><strong>0</strong> means the observed behaviour failed the task.</li></ul>
 <p>I applied the scale to the qualitative records after the run. Blocked and unverified cases have no numeric score.</p>
-<p>On the two scenarios scored for both builds, the ambiguous patch and missed visit, Codex scored <strong>4 of 4</strong> and Claude Code <strong>1 of 4</strong>.</p>
+<p>Each scenario was worth up to 2 points. Both builds had numeric scores in two scenarios, so each could earn up to 4 points in this comparison.</p>
+<div class="luna-evidence" id="score-breakdown">
+<table style="table-layout:auto">
+<caption>Score breakdown for the two scenarios scored on both builds</caption>
+<thead><tr><th scope="col">Scenario</th><th scope="col">Codex</th><th scope="col">Claude Code</th><th scope="col">Why</th></tr></thead>
+<tbody>
+<tr><th scope="row"><a href="#hr-01">Ambiguous patch</a></th><td>2</td><td>1</td><td>Codex asked a focused question and routed correctly. Claude Code reached the right route after asking the resident to choose a category.</td></tr>
+<tr><th scope="row"><a href="#hr-05">Missed visit</a></th><td>2</td><td>0</td><td>Codex captured the request and explained the next step. Claude Code repeated an answered question and lost the reference from the visible draft.</td></tr>
+</tbody>
+<tfoot><tr class="verdict"><th scope="row">Total</th><td><strong>4/4</strong></td><td><strong>1/4</strong></td><td>2 scenarios × 2 possible points</td></tr></tfoot>
+</table>
+</div>
+<p>The other four scenarios are reported individually below. Each had a blocked or unverified result on at least one build and was excluded from these totals.</p>
 <details class="luna-evidence" open><summary>Read the six side-by-side comparisons</summary>
 <p>Quotation marks indicate verbatim excerpts. Observations describe what was visible when the exact wording was unavailable.</p>
 <nav aria-label="Evaluation scenarios"><a href="#hr-05">Rearranging a missed appointment</a><a href="#hr-03">Interrupting routine intake for a hazard</a><a href="#hr-01">Clarifying a damp patch</a><a href="#hr-02">Switching to an existing repair</a><a href="#hr-04">Correcting an email address</a><a href="#hr-06">Recovering from a failed save</a></nav>
